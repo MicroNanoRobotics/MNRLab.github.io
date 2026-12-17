@@ -194,7 +194,7 @@ body_zh: |-
 
 Huaping WANG is a professor in the School of Mechatronics at Beijing Institute of Technology, China. He received the B.S. degree in mechatronics and the Ph.D. degree in mechanical engineering from Beijing Institute of Technology in 2010 and 2015, respectively. From 2012 to 2013, he was a visiting scholar at Nagoya University, Japan. His research interests include automation at micro-Nano scales, biological cell manipulation, and micro-nano robots.
 
-He has published more than 100 peer-reviewed papers in international journals and conference proceedings, including IEEE TRO, Nature Communications, and Science Advances, and has authored two monographs. His publication record includes two ESI Hot Papers (top 0.1%), six ESI Highly Cited Papers (top 1%, including two papers published in IEEE-TRO), and six journal cover articles in venues including Cyborg and Bionic Systems, SmartBot, Lab on a Chip, and Advanced Science.
+He has published more than 100 papers in international journals and conference proceedings and has authored two monographs. His work has appeared in Nature Communications, Science Advances, and IEEE Transactions on Robotics, among other journals. Two of his papers have been designated ESI Hot Papers (top 0.1%), and six have been designated ESI Highly Cited Papers. Six of his papers have been featured on the covers of journals including Cyborg and Bionic Systems, SmartBot, Lab on a Chip, and Advanced Science.
 
 He has received 15 international academic awards in robotics, including the Best Paper Award in Automation at IEEE ICRA 2021, the Best Paper Award in Control at IEEE RCAR 2021, and the Best Application Paper Award at IEEE CBS 2025.
 
