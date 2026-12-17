@@ -95,7 +95,7 @@ body_zh: |-
 
   王化平，北京理工大学机电学院教授。2010 年和 2015 年分别获北京理工大学机械电子工程学士学位和机械工程博士学位。2012 年至 2013 年在日本名古屋大学访学。主要研究方向包括微纳尺度自动化、生物细胞操作和微纳机器人。
 
-  在《IEEE Transactions on Robotics》（IEEE TRO）、《Nature Communications》《Science Advances》等国际期刊及国际会议论文集上发表同行评议论文 100 余篇，出版学术专著 2 部。2 篇论文入选 ESI 热点论文（前 0.1%），6 篇入选 ESI 高被引论文（前 1%，其中 2 篇发表于 IEEE TRO），另有 6 篇获选《Cyborg and Bionic Systems》《SmartBot》《Lab on a Chip》《Advanced Science》等期刊的封面论文。
+  在《Nature Communications》、《Science Advances》、《IEEE Transactions on Robotics》等国际期刊及国际会议论文集上发表论文 100 余篇，出版学术专著 2 部。2 篇论文入选 ESI 热点论文（前 0.1%），6 篇入选 ESI 高被引论文，另有 6 篇获选《Cyborg and Bionic Systems》《SmartBot》《Lab on a Chip》《Advanced Science》等期刊的封面论文。
 
   获机器人领域国际学术奖励 15 项，包括 IEEE ICRA 2021 自动化领域最佳论文奖、IEEE RCAR 2021 控制领域最佳论文奖和 IEEE CBS 2025 最佳应用论文奖。
 
