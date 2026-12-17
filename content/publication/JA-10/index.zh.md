@@ -12,8 +12,8 @@ authors:
 - "Tao Sun"
 - "Qing Shi"
 - "Huaping Wang"
-date: "2024-01-01T00:00:00Z"
-publishDate: "2024-01-01T00:00:00Z"
+date: '2024-01-08T00:00:00Z'
+publishDate: '2024-01-08T00:00:00Z'
 publication_types:
 - article-journal
 publication: "Cyborg and Bionic Systems"

@@ -13,8 +13,8 @@ authors:
 - "Maolin Wang"
 - "Qiang Huang"
 - "Toshio Fukuda"
-date: "2022-01-01T00:00:00Z"
-publishDate: "2022-01-01T00:00:00Z"
+date: '2023-03-24T00:00:00Z'
+publishDate: '2023-03-24T00:00:00Z'
 publication_types:
 - paper-conference
 publication: "2022 IEEE International Conference on Cyborg and Bionic Systems (CBS)"
@@ -24,8 +24,8 @@ publication_short_zh: ""
 doi: "10.1109/CBS55922.2023.10115406"
 abstract: ""
 abstract_zh: ""
-summary: "2022 IEEE International Conference on Cyborg and Bionic Systems (CBS), 2022."
-summary_zh: "2022 IEEE International Conference on Cyborg and Bionic Systems (CBS), 2022."
+summary: 2022 IEEE International Conference on Cyborg and Bionic Systems (CBS), 2023.
+summary_zh: 2022 IEEE International Conference on Cyborg and Bionic Systems (CBS), 2023.
 tags:
 - Conference
 featured: false

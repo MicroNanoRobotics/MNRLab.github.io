@@ -13,8 +13,8 @@ authors:
 - "Qiang Huang"
 - "Toshio Fukuda"
 - "Huaping Wang"
-date: "2024-01-01T00:00:00Z"
-publishDate: "2024-01-01T00:00:00Z"
+date: '2025-01-15T00:00:00Z'
+publishDate: '2025-01-15T00:00:00Z'
 publication_types:
 - article-journal
 publication: "IEEE/ASME Transactions on Mechatronics"
@@ -24,8 +24,8 @@ publication_short_zh: ""
 doi: "10.1109/TMECH.2024.3521085"
 abstract: ""
 abstract_zh: ""
-summary: "IEEE/ASME Transactions on Mechatronics, 2024."
-summary_zh: "IEEE/ASME Transactions on Mechatronics, 2024."
+summary: IEEE/ASME Transactions on Mechatronics, 2025.
+summary_zh: IEEE/ASME Transactions on Mechatronics, 2025.
 tags:
 - Article
 featured: false

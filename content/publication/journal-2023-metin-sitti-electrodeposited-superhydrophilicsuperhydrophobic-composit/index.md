@@ -2,24 +2,25 @@
 cms_language: en
 cms_collection: journal_en
 translationKey: publication-journal-2023-metin-sitti-electrodeposited-superhydrophilicsuperhydrophobic-composit
-title: "Metin Sitti. Electrodeposited superhydrophilic‐superhydrophobic composites for untethered multi‐stimuli‐responsive soft millirobots"
-title_zh: "Metin Sitti. Electrodeposited superhydrophilic‐superhydrophobic composites for untethered multi‐stimuli‐responsive soft millirobots"
+title: Electrodeposited Superhydrophilic-Superhydrophobic Composites for Untethered Multi-Stimuli-Responsive Soft Millirobots
+title_zh: Electrodeposited Superhydrophilic-Superhydrophobic Composites for Untethered Multi-Stimuli-Responsive Soft Millirobots
 authors:
-- "Zhiqiang Zheng"
-- "Jie Han"
-- "Sinan Ozgun Demir"
-- "Huaping Wang"
-- "Weitao Jiang"
-- "Hongzhong Liu"
-date: "2023-01-01T00:00:00Z"
-publishDate: "2023-01-01T00:00:00Z"
+- Zhiqiang Zheng
+- Jie Han
+- Sinan Ozgun Demir
+- Huaping Wang
+- Weitao Jiang
+- Hongzhong Liu
+- Metin Sitti
+date: '2023-06-08T00:00:00Z'
+publishDate: '2023-06-08T00:00:00Z'
 publication_types:
 - article-journal
 publication: "Advanced Science"
 publication_zh: "Advanced Science"
 publication_short: ""
 publication_short_zh: ""
-doi: ""
+doi: 10.1002/advs.202302409
 abstract: ""
 abstract_zh: ""
 summary: "Advanced Science, 2023."

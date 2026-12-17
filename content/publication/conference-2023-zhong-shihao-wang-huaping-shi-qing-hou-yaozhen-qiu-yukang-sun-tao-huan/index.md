@@ -2,8 +2,8 @@
 cms_language: en
 cms_collection: conference_en
 translationKey: publication-conference-2023-zhong-shihao-wang-huaping-shi-qing-hou-yaozhen-qiu-yukang-sun-tao-huan
-title: "Zhong Shihao,Wang Huaping*, Shi Qing, Hou Yaozhen, Qiu Yukang, Sun Tao, Huang Qiang, Fukuda Toshio, Path Tracking Contro"
-title_zh: "Zhong Shihao,Wang Huaping*, Shi Qing, Hou Yaozhen, Qiu Yukang, Sun Tao, Huang Qiang, Fukuda Toshio, Path Tracking Contro"
+title: Path Tracking Control for Helical Microrobots Based on Fusion of Geometric and Model-Free Methods
+title_zh: Path Tracking Control for Helical Microrobots Based on Fusion of Geometric and Model-Free Methods
 authors:
 - "Shihao Zhong"
 - "Huaping Wang"
@@ -13,8 +13,8 @@ authors:
 - "Tao Sun"
 - "Qiang Huang"
 - "Toshio Fukuda"
-date: "2023-01-01T00:00:00Z"
-publishDate: "2023-01-01T00:00:00Z"
+date: '2023-07-11T00:00:00Z'
+publishDate: '2023-07-11T00:00:00Z'
 publication_types:
 - paper-conference
 publication: "2023 IEEE 13th International Conference on CYBER Technology in Automation, Control, and Intelligent Systems (CYBER)"

@@ -2,8 +2,8 @@
 cms_language: en
 cms_collection: journal_en
 translationKey: publication-journal-2025-bio-integrated-microbots-fabrication-actuation-and-biomedical-applicat
-title: "Bio-Integrated Microbots: Fabrication, Actuation and Biomedical Applications"
-title_zh: "Bio-Integrated Microbots: Fabrication, Actuation and Biomedical Applications"
+title: 'Bio-Integrated Microrobots: Fabrication, Actuation and Biomedical Applications'
+title_zh: 'Bio-Integrated Microrobots: Fabrication, Actuation and Biomedical Applications'
 authors:
 - "Huaping Wang"
 - "Jiaxin Liu"
@@ -11,8 +11,8 @@ authors:
 - "Qing Shi"
 - "Qiang Huang"
 - "Toshio Fukuda"
-date: "2025-01-01T00:00:00Z"
-publishDate: "2025-01-01T00:00:00Z"
+date: '2025-03-13T00:00:00Z'
+publishDate: '2025-03-13T00:00:00Z'
 publication_types:
 - article-journal
 publication: "SmartBot"

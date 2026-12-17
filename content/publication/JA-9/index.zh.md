@@ -12,8 +12,8 @@ authors:
 - "Qiang Huang"
 - "Toshio Fukuda"
 - "Huaping Wang"
-date: "2023-01-01T00:00:00Z"
-publishDate: "2023-01-01T00:00:00Z"
+date: '2023-12-20T00:00:00Z'
+publishDate: '2023-12-20T00:00:00Z'
 publication_types:
 - article-journal
 publication: "IEEE Transactions on Automation Science and Engineering"

@@ -2,7 +2,7 @@
 cms_language: zh
 cms_collection: journal_zh
 translationKey: publication-JA-4
-title: "IHVIN-GAT-based Path Planning for Parallel and Independent Manipulation of Heterogeneous Microtargets via OETs in Unstructured Environment"
+title: IHVIN-GAT-Based Path Planning for Parallel and Independent Manipulation of Heterogeneous Microtargets via OETs in Unstructured Environments
 authors:
 - "Jiaxin Liu"
 - "Shilong Qin"
@@ -12,8 +12,8 @@ authors:
 - "Qiang Huang"
 - "Toshio Fukuda"
 - "Huaping Wang"
-date: "2024-01-01T00:00:00Z"
-publishDate: "2024-01-01T00:00:00Z"
+date: '2024-09-06T00:00:00Z'
+publishDate: '2024-09-06T00:00:00Z'
 publication_types:
 - article-journal
 publication: "IEEE Transactions on Systems, Man, and Cybernetics: Systems"

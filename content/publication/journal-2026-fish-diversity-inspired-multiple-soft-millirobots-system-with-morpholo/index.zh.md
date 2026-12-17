@@ -2,7 +2,7 @@
 cms_language: zh
 cms_collection: journal_zh
 translationKey: publication-journal-2026-fish-diversity-inspired-multiple-soft-millirobots-system-with-morpholo
-title: "Fish-Diversity-Inspired Multiple Soft Millirobots System with Morphology-Encoded Selective Control"
+title: Fish-diversity–inspired multiple soft millirobot system with morphology-encoded selective control
 authors:
 - "Zhengyuan Xin"
 - "Zhiqiang Zheng"
@@ -12,8 +12,8 @@ authors:
 - "Toshio Fukuda"
 - "Metin Sitti"
 - "Huaping Wang"
-date: "2026-01-01T00:00:00Z"
-publishDate: "2026-01-01T00:00:00Z"
+date: '2026-05-15T00:00:00Z'
+publishDate: '2026-05-15T00:00:00Z'
 publication_types:
 - article-journal
 publication: "Science Advances"

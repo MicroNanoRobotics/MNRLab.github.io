@@ -12,13 +12,13 @@ authors:
 - "Qing Shi"
 - "Huaping Wang"
 - "Yaozhen Hou"
-date: "2024-01-01T00:00:00Z"
-publishDate: "2024-01-01T00:00:00Z"
+date: '2024-08-09T00:00:00Z'
+publishDate: '2024-08-09T00:00:00Z'
 publication_types:
 - paper-conference
 publication: "2024 2nd International Conference on Frontiers of Intelligent Manufacturing and Automation (CFIMA 2024)"
 publication_short: ""
-doi: ""
+doi: 10.1145/3704558.3707064
 abstract: ""
 summary: "2024 2nd International Conference on Frontiers of Intelligent Manufacturing and Automation (CFIMA 2024), 2024."
 tags:

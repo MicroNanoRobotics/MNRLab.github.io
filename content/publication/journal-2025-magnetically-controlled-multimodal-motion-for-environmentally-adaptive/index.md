@@ -13,8 +13,8 @@ authors:
 - "Qiang Huang"
 - "Toshio Fukuda"
 - "Huaping Wang"
-date: "2025-01-01T00:00:00Z"
-publishDate: "2025-01-01T00:00:00Z"
+date: '2025-10-25T00:00:00Z'
+publishDate: '2025-10-25T00:00:00Z'
 publication_types:
 - article-journal
 publication: "The Innovation"

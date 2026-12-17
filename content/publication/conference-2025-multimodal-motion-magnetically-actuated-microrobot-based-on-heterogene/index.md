@@ -13,8 +13,8 @@ authors:
 - "Sunshi Huang"
 - "Yiaozhen Hou"
 - "Huaping Wang"
-date: "2025-01-01T00:00:00Z"
-publishDate: "2025-01-01T00:00:00Z"
+date: '2025-10-17T00:00:00Z'
+publishDate: '2025-10-17T00:00:00Z'
 publication_types:
 - paper-conference
 publication: "2025 IEEE International Conference on Cyborg and Bionic Systems (CBS)"

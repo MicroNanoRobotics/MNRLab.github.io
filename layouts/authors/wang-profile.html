@@ -1,0 +1,55 @@
+{{ define "main" }}
+{{ $zh := eq .Language.Lang "zh" }}
+<section id="profile-page" class="pt-5 wang-profile">
+  <style>
+    .wang-profile .article-style h2 {scroll-margin-top:6rem; margin-top:2.1rem; padding-bottom:.45rem; border-bottom:1px solid rgba(126,143,161,.28)}
+    .wang-profile .article-style h2:first-child {margin-top:0}
+    .wang-profile .article-style li {margin-bottom:.55rem; line-height:1.55}
+    .wang-profile .article-style ol, .wang-profile .article-style ul {padding-left:1.4rem}
+    .wang-profile .article-style li::marker {color:#638099; font-variant-numeric:tabular-nums}
+    .wang-profile .article-style strong {font-variant-numeric:tabular-nums}
+    .wang-profile details {font-size:.87rem; margin:1rem 0; overflow-wrap:anywhere}
+    .wang-profile summary {cursor:pointer; font-weight:600}
+    .wang-profile details li {margin:.55rem 0}
+    .wang-profile .profile-nav {font-size:.88rem; line-height:1.42; margin:1rem 0 2rem; border-left:2px solid rgba(85,128,165,.32)}
+    .wang-profile .profile-nav ul {list-style:none; padding-left:1rem}
+    .wang-profile .profile-nav li {margin:.48rem 0}
+    .wang-profile .portrait-title h1 {font-size:1.7rem; font-weight:400}
+    @media(max-width:991px){.wang-profile .profile-nav ul {display:flex; flex-wrap:wrap; gap:.3rem 1rem}.wang-profile .profile-nav li {margin:.15rem 0}.wang-profile .article-style {margin-top:1.5rem}}
+  </style>
+  <div class="container">
+    <div class="row">
+      <aside class="col-12 col-lg-4">
+        <div id="profile">
+          {{ with (.Resources.ByType "image").GetMatch "*avatar*" }}
+            {{ $photo := .Fill "270x270 Center" }}
+            <img class="avatar avatar-circle" width="270" height="270" src="{{ $photo.RelPermalink }}" alt="{{ $.Title }}">
+          {{ end }}
+          <div class="portrait-title">
+            <h1>{{ .Title }}</h1>
+            <h3>{{ .Params.role }}</h3>
+            {{ range .Params.organizations }}
+            <h3><a href="{{ .url }}" target="_blank" rel="noopener">{{ if $zh }}北京理工大学{{ else }}{{ .name }}{{ end }}</a></h3>
+            {{ end }}
+          </div>
+          {{ with .Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+        </div>
+        <div class="profile-nav">{{ .TableOfContents }}</div>
+        {{ with .Params.education.courses }}
+        <details>
+          <summary>{{ if $zh }}详细任职与学习经历{{ else }}Detailed appointments and education{{ end }}</summary>
+          <ul>{{ range . }}<li>{{ .course }} ({{ .year }})<br>{{ .institution }}</li>{{ end }}</ul>
+        </details>
+        {{ end }}
+        {{ with where .Pages ".IsNode" false }}
+        <details>
+          <summary>{{ if $zh }}相关成果{{ else }}Related publications{{ end }}</summary>
+          <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+        </details>
+        {{ end }}
+      </aside>
+      <article class="col-12 col-lg-8 article-style">{{ .Content }}</article>
+    </div>
+  </div>
+</section>
+{{ end }}

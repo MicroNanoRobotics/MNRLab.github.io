@@ -12,8 +12,8 @@ authors:
 - "Tao Sun"
 - "Qiang Huang"
 - "Toshio Fukuda"
-date: "2024-01-01T00:00:00Z"
-publishDate: "2024-01-01T00:00:00Z"
+date: '2024-03-27T00:00:00Z'
+publishDate: '2024-03-27T00:00:00Z'
 publication_types:
 - article-journal
 publication: "IEEE Transactions on Systems, Man, and Cybernetics: Systems"

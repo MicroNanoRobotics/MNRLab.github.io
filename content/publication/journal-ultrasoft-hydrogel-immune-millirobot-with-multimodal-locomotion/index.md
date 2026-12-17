@@ -5,22 +5,22 @@ translationKey: Ultrasoft hydrogel immune millirobot with multimodal locomotion
 title: Ultrasoft hydrogel immune millirobot with multimodal locomotion
 title_zh: Ultrasoft hydrogel immune millirobot with multimodal locomotion
 authors:
-  - Zhiqiang Zheng
-  - Sinan Ozgun Demir
-  - Anping Wu
-  - Shihao Zhong
-  - Zhengyuan Xi
-  - Chunxu Yuan
-  - Huaping Wang
-  - Metin Sitti
-  - Yu Sun
-  - Lixin Dong
-date: 2025-11-03T17:08:00.000+08:00
-publishDate: 2025-11-03T17:08:00.000+08:00
+- Zhiqiang Zheng
+- Sinan Ozgun Demir
+- Anping Wu
+- Shihao Zhong
+- Zhengyuan Xin
+- Chunxu Yuan
+- Huaping Wang
+- Metin Sitti
+- Yu Sun
+- Lixin Dong
+date: '2025-12-03T00:00:00Z'
+publishDate: '2025-12-03T00:00:00Z'
 publication_types:
   - article-journal
-publication: " Science Advances"
-publication_zh: " Science Advances"
+publication: Science Advances
+publication_zh: Science Advances
 abstract: "Advancements in cellular immunotherapy demanded efficient immune cell
   delivery. To meet this need, we introduced hydrogel-based immune millirobots
   designed for high immune cell loading and precise tumor targeting. These
@@ -51,7 +51,7 @@ abstract_zh: "Advancements in cellular immunotherapy demanded efficient immune
   and biodegradability and caused no adverse effects postimplantation. This work
   showcased a responsive, soft robotic system with potential for advancing
   immune cell delivery and exploring tumor-immune dynamics in cancer therapy."
-doi: "DOI: 10.1126/sciadv.adw9133"
+doi: 10.1126/sciadv.adw9133
 url_pdf: zzq-sa.pdf
 featured: false
 image:

@@ -13,8 +13,8 @@ authors:
 - "Qing Shi"
 - "Qiang Huang"
 - "Huaping Wang"
-date: "2024-01-01T00:00:00Z"
-publishDate: "2024-01-01T00:00:00Z"
+date: '2024-06-24T00:00:00Z'
+publishDate: '2024-06-24T00:00:00Z'
 publication_types:
 - paper-conference
 publication: "2024 IEEE International Conference on Real-time Computing and Robotics (RCAR)"

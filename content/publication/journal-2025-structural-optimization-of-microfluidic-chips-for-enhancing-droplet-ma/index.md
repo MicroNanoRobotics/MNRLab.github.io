@@ -2,8 +2,8 @@
 cms_language: en
 cms_collection: journal_en
 translationKey: publication-journal-2025-structural-optimization-of-microfluidic-chips-for-enhancing-droplet-ma
-title: "Structural Optimization of Microfluidic Chips for Enhancing Droplet Manipulation and Observation"
-title_zh: "Structural Optimization of Microfluidic Chips for Enhancing Droplet Manipulation and Observation"
+title: Structural Optimization of Microfluidic Chips for Enhancing Droplet Manipulation and Observation via Electrodynamics Simulation
+title_zh: Structural Optimization of Microfluidic Chips for Enhancing Droplet Manipulation and Observation via Electrodynamics Simulation
 authors:
 - "Yanfeng Zhao"
 - "Zhiqiang Zheng"
@@ -13,8 +13,8 @@ authors:
 - "Anping Wu"
 - "Qing Shi"
 - "Huaping Wang"
-date: "2025-01-01T00:00:00Z"
-publishDate: "2025-01-01T00:00:00Z"
+date: '2025-03-06T00:00:00Z'
+publishDate: '2025-03-06T00:00:00Z'
 publication_types:
 - article-journal
 publication: "Cyborg and Bionic Systems"

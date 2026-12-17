@@ -12,8 +12,8 @@ authors:
 - "Qiang Huang"
 - "Toshio Fukuda"
 - "Huaping Wang"
-date: "2026-01-01T00:00:00Z"
-publishDate: "2026-01-01T00:00:00Z"
+date: '2026-03-18T00:00:00Z'
+publishDate: '2026-03-18T00:00:00Z'
 publication_types:
 - article-journal
 publication: "IEEE Transactions on Robotics"

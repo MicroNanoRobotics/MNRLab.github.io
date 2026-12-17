@@ -13,8 +13,8 @@ authors:
 - "Qiang Huang"
 - "Toshio Fukuda"
 - "Huaping Wang"
-date: "2025-01-01T00:00:00Z"
-publishDate: "2025-01-01T00:00:00Z"
+date: '2026-02-10T00:00:00Z'
+publishDate: '2026-02-10T00:00:00Z'
 publication_types:
 - article-journal
 publication: "IEEE Transactions on Cybernetics"
@@ -24,8 +24,8 @@ publication_short_zh: ""
 doi: "10.1109/TCYB.2026.3658831"
 abstract: ""
 abstract_zh: ""
-summary: "IEEE Transactions on Cybernetics, 2025."
-summary_zh: "IEEE Transactions on Cybernetics, 2025."
+summary: IEEE Transactions on Cybernetics, 2026.
+summary_zh: IEEE Transactions on Cybernetics, 2026.
 tags:
 - Article
 featured: false

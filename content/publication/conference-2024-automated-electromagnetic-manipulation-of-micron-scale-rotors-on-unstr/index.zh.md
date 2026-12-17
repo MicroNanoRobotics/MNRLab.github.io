@@ -11,13 +11,13 @@ authors:
 - "Shi Qing"
 - "Huang Qiang"
 - "Wang Huaping"
-date: "2024-01-01T00:00:00Z"
-publishDate: "2024-01-01T00:00:00Z"
+date: '2024-07-08T00:00:00Z'
+publishDate: '2024-07-08T00:00:00Z'
 publication_types:
 - paper-conference
 publication: "2024 International Conference on Advanced Robotics and Mechatronics (ICARM)"
 publication_short: ""
-doi: "10.1109/ICARM62033.2024"
+doi: 10.1109/ICARM62033.2024.10715830
 abstract: ""
 summary: "2024 International Conference on Advanced Robotics and Mechatronics (ICARM), 2024."
 tags:

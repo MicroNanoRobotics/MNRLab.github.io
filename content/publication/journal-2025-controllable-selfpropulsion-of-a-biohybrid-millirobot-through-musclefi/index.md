@@ -12,8 +12,8 @@ authors:
 - "Juan Cui"
 - "Toshio Fukuda"
 - "Huaping Wang"
-date: "2025-01-01T00:00:00Z"
-publishDate: "2025-01-01T00:00:00Z"
+date: '2026-05-23T00:00:00Z'
+publishDate: '2026-05-23T00:00:00Z'
 publication_types:
 - article-journal
 publication: "Advanced Functional Materials"
@@ -23,8 +23,8 @@ publication_short_zh: ""
 doi: "10.1002/adfm.76111"
 abstract: ""
 abstract_zh: ""
-summary: "Advanced Functional Materials, 2025."
-summary_zh: "Advanced Functional Materials, 2025."
+summary: Advanced Functional Materials, 2026.
+summary_zh: Advanced Functional Materials, 2026.
 tags:
 - Article
 featured: false
