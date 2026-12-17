@@ -5,6 +5,16 @@ translationKey: publication-patent-cn116688333b
 title: Drug delivery system, microrobot and method for fabricating the microrobot
 title_zh: 给药系统及微型机器人和微型机器人制备方法
 authors:
+- Yigao Gao
+- Huaping Wang
+- Zhengyuan Xin
+- Maolin Wang
+- Siyu Guo
+- Yaozhen Hou
+- Qing Shi
+- Qiang Huang
+- Toshio Fukuda
+authors_zh:
 - 高亦高
 - 王化平
 - 辛正远
@@ -56,4 +66,4 @@ body_zh: |-
 
 **Original title**　给药系统及微型机器人和微型机器人制备方法
 
-**Inventors as listed in the grant**　高亦高、王化平、辛正远、王茂霖、郭斯宇、侯尧珍、石青、黄强、福田敏男
+**Inventors**　Yigao Gao, Huaping Wang, Zhengyuan Xin, Maolin Wang, Siyu Guo, Yaozhen Hou, Qing Shi, Qiang Huang, Toshio Fukuda

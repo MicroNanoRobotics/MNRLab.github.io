@@ -662,10 +662,15 @@ collections:
     name: title_zh
     widget: string
     required: false
-  - label: Authors / Inventors
+  - label: Authors / Inventors (English)
     name: authors
     widget: list
     required: true
+  - label: 作者或发明人（中文）
+    name: authors_zh
+    widget: list
+    required: false
+    hint: 按英文署名顺序填写。留空时中文版沿用英文署名。
   - label: Date
     name: date
     widget: datetime
@@ -996,10 +1001,15 @@ collections:
     name: title_zh
     widget: string
     required: false
-  - label: Authors / Inventors
+  - label: Authors / Inventors (English)
     name: authors
     widget: list
     required: true
+  - label: 作者或发明人（中文）
+    name: authors_zh
+    widget: list
+    required: false
+    hint: 按英文署名顺序填写。留空时中文版沿用英文署名。
   - label: Date
     name: date
     widget: datetime
@@ -1163,10 +1173,15 @@ collections:
     name: title_zh
     widget: string
     required: false
-  - label: Authors / Inventors
+  - label: Authors / Inventors (English)
     name: authors
     widget: list
     required: true
+  - label: 作者或发明人（中文）
+    name: authors_zh
+    widget: list
+    required: false
+    hint: 按英文署名顺序填写。留空时中文版沿用英文署名。
   - label: Date
     name: date
     widget: datetime

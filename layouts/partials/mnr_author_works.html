@@ -1,0 +1,10 @@
+{{/* English publication terms can differ from the member's original profile key. */}}
+{{- $works := where .Pages ".IsNode" false -}}
+{{- if and (eq .Lang "en") .File .Params.title_zh -}}
+  {{- $localized := where (where site.RegularPages "Section" "publication") "Params.authors_zh" "intersect" (slice .Params.title_zh) -}}
+  {{- $localized = where $localized "Params.authors" "intersect" (slice .Title) -}}
+  {{- if $localized -}}
+    {{- $works = sort (union $works $localized) "Date" "desc" -}}
+  {{- end -}}
+{{- end -}}
+{{- return $works -}}

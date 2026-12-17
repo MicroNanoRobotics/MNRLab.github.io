@@ -5,6 +5,15 @@ translationKey: publication-patent-cn119326453b
 title: Bioinspired origami robot for intestinal sampling and its fabrication method
 title_zh: 一种仿生折纸肠道采样机器人及其制备方法
 authors:
+- Huaping Wang
+- Ruhao Nie
+- Wenbo Li
+- Haotian Yang
+- Shihao Zhong
+- Yaozhen Hou
+- Qing Shi
+- Qiang Huang
+authors_zh:
 - 王化平
 - 聂汝豪
 - 李文博
@@ -55,4 +64,4 @@ body_zh: |-
 
 **Original title**　一种仿生折纸肠道采样机器人及其制备方法
 
-**Inventors as listed in the grant**　王化平、聂汝豪、李文博、杨昊天、钟世豪、侯尧珍、石青、黄强
+**Inventors**　Huaping Wang, Ruhao Nie, Wenbo Li, Haotian Yang, Shihao Zhong, Yaozhen Hou, Qing Shi, Qiang Huang

@@ -5,6 +5,14 @@ translationKey: publication-patent-cn110548214b
 title: Fabrication of a miniature smart calcium alginate hydrogel end effector
 title_zh: 微型智能海藻酸钙水凝胶末端操作器的制备方法
 authors:
+- Huaping Wang
+- Qing Shi
+- Zhiqiang Zheng
+- Shijie Liu
+- Jiawei Tan
+- Qiang Huang
+- Toshio Fukuda
+authors_zh:
 - 王化平
 - 石青
 - 郑志强
@@ -55,4 +63,4 @@ body_zh: |-
 
 **Original title**　微型智能海藻酸钙水凝胶末端操作器的制备方法
 
-**Inventors as listed in the grant**　王化平、石青、郑志强、刘仕杰、谭嘉伟、黄强、福田敏男
+**Inventors**　Huaping Wang, Qing Shi, Zhiqiang Zheng, Shijie Liu, Jiawei Tan, Qiang Huang, Toshio Fukuda

@@ -1,0 +1,16 @@
+{{/* Keep old English archive links and language switches for the inventor names previously in Chinese. */}}
+{{ range $original, $name := site.Data.legacy_inventor_links }}
+  {{ if not (fileExists (printf "content/authors/%s/_index.md" $original)) }}
+    {{ $.AddPage (dict
+        "kind" "term"
+        "path" $original
+        "title" $name
+        "url" (printf "/author/%s/" $original)
+        "layout" "inventor-redirect"
+        "build" (dict "list" "never" "render" "always")
+        "sitemap" (dict "disable" true)
+        "params" (dict "target" (printf "author/%s/" (urlize $name)))
+        "outputs" (slice "html")
+    ) }}
+  {{ end }}
+{{ end }}

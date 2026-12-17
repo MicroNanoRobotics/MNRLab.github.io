@@ -41,7 +41,7 @@
           <ul>{{ range . }}<li>{{ .course }} ({{ .year }})<br>{{ .institution }}</li>{{ end }}</ul>
         </details>
         {{ end }}
-        {{ with where .Pages ".IsNode" false }}
+        {{ with partial "mnr_author_works.html" . }}
         <details>
           <summary>{{ if $zh }}相关成果{{ else }}Related publications{{ end }}</summary>
           <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>

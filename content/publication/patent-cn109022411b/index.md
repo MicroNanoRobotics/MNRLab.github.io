@@ -5,6 +5,12 @@ translationKey: publication-patent-cn109022411b
 title: Construction of 3D microtissues by electrodeposition and robotic manipulation
 title_zh: 基于电沉积和机器人操作的3D微组织构建方法
 authors:
+- Huaping Wang
+- Zhiqiang Zheng
+- Qing Shi
+- Haojun Hu
+- Dezhao Guo
+authors_zh:
 - 王化平
 - 郑志强
 - 石青
@@ -53,4 +59,4 @@ body_zh: |-
 
 **Original title**　基于电沉积和机器人操作的3D微组织构建方法
 
-**Inventors as listed in the grant**　王化平、郑志强、石青、胡豪俊、郭德昭
+**Inventors**　Huaping Wang, Zhiqiang Zheng, Qing Shi, Haojun Hu, Dezhao Guo

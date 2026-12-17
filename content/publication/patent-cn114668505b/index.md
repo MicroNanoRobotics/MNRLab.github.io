@@ -5,6 +5,16 @@ translationKey: publication-patent-cn114668505b
 title: Control system, method, electronic device and medium for magnetically controlled helical microrobots
 title_zh: 磁控螺旋微机器人的控制系统、方法、电子设备及介质
 authors:
+- Huaping Wang
+- Yaozhen Hou
+- Maolin Wang
+- Tianrui Wu
+- Shihao Zhong
+- Yukang Qiu
+- Qing Shi
+- Qiang Huang
+- Toshio Fukuda
+authors_zh:
 - 王化平
 - 侯尧珍
 - 王茂霖
@@ -56,4 +66,4 @@ body_zh: |-
 
 **Original title**　磁控螺旋微机器人的控制系统、方法、电子设备及介质
 
-**Inventors as listed in the grant**　王化平、侯尧珍、王茂霖、吴天睿、钟世豪、裘宇康、石青、黄强、福田敏男
+**Inventors**　Huaping Wang, Yaozhen Hou, Maolin Wang, Tianrui Wu, Shihao Zhong, Yukang Qiu, Qing Shi, Qiang Huang, Toshio Fukuda

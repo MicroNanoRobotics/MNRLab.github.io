@@ -111,6 +111,11 @@ def sync_pair(source: Path, field_pairs: list[tuple[str, str]], body_key: str = 
     out_fm = source_fm
     for target_key, source_key in field_pairs:
         source_block = get_block(source_fm, source_key)
+        # A blank optional list in Decap should inherit the English byline.
+        if source_key == "authors_zh" and source_block:
+            value = source_block.partition(":")[2].strip()
+            if value in ("", "[]", "null", "~", "''", '""'):
+                continue
         if source_block:
             out_fm = set_block(out_fm, target_key, rename_block(source_block, source_key, target_key))
 
@@ -144,7 +149,7 @@ FOLDERS = [
     (ROOT / "content" / "research", "index.md", COMMON + [("related_publications", "related_publications_zh")]),
     (ROOT / "content" / "facilities", "index.md", COMMON + [("category", "category_zh"), ("location", "location_zh"), ("responsible_person", "responsible_person_zh"), ("equipment_list", "equipment_list_zh")]),
     (ROOT / "content" / "gallery", "index.md", COMMON + [("event", "event_zh"), ("location", "location_zh")]),
-    (ROOT / "content" / "publication", "index.md", COMMON + [("publication", "publication_zh"), ("publication_short", "publication_short_zh")]),
+    (ROOT / "content" / "publication", "index.md", COMMON + [("authors", "authors_zh"), ("publication", "publication_zh"), ("publication_short", "publication_short_zh")]),
     (ROOT / "content" / "authors", "_index.md", [("title", "title_zh"), ("name", "name_zh"), ("role", "role_zh"), ("bio", "bio_zh"), ("interests", "interests_zh"), ("education", "education_zh")]),
 ]
 

@@ -5,6 +5,14 @@ translationKey: publication-patent-cn119550309b
 title: Human–machine collaborative decision-making for microrobot morphology using image and physiological data fusion
 title_zh: 基于图像与生理信息融合感知的微机器人形态人机协同决策方法、系统、装置、介质及产品
 authors:
+- Huaping Wang
+- Shihao Zhong
+- Ruhao Nie
+- Jiabao Du
+- Haotian Yang
+- Haotian Yan
+- Yaozhen Hou
+authors_zh:
 - 王化平
 - 钟世豪
 - 聂汝豪
@@ -54,4 +62,4 @@ body_zh: |-
 
 **Original title**　基于图像与生理信息融合感知的微机器人形态人机协同决策方法、系统、装置、介质及产品
 
-**Inventors as listed in the grant**　王化平、钟世豪、聂汝豪、杜佳宝、杨昊天、严皓天、侯尧珍
+**Inventors**　Huaping Wang, Shihao Zhong, Ruhao Nie, Jiabao Du, Haotian Yang, Haotian Yan, Yaozhen Hou

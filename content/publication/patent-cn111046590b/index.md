@@ -5,6 +5,13 @@ translationKey: publication-patent-cn111046590b
 title: Controlled fabrication of a biological microscaffold for guiding neuronal growth
 title_zh: 一种诱导神经细胞定向生长的生物微支架可控型加工方法
 authors:
+- Menghua Liu
+- Huaping Wang
+- Qing Shi
+- Xin Li
+- Qiang Huang
+- Toshio Fukuda
+authors_zh:
 - 刘梦华
 - 王化平
 - 石青
@@ -54,4 +61,4 @@ body_zh: |-
 
 **Original title**　一种诱导神经细胞定向生长的生物微支架可控型加工方法
 
-**Inventors as listed in the grant**　刘梦华、王化平、石青、李鑫、黄强、福田敏男
+**Inventors**　Menghua Liu, Huaping Wang, Qing Shi, Xin Li, Qiang Huang, Toshio Fukuda

@@ -5,6 +5,14 @@ translationKey: publication-patent-cn114107047b
 title: Microfluidic channel with an embedded 3D scaffold fabricated by two-photon lithography for multicellular co-culture
 title_zh: 基于双光子光刻的多细胞共培养三维微支架嵌合流道
 authors:
+- Huaping Wang
+- Menghua Liu
+- Xinyi Dong
+- Qing Shi
+- Yaozhen Hou
+- Qiang Huang
+- Toshio Fukuda
+authors_zh:
 - 王化平
 - 刘梦华
 - 董欣怡
@@ -55,4 +63,4 @@ body_zh: |-
 
 **Original title**　基于双光子光刻的多细胞共培养三维微支架嵌合流道
 
-**Inventors as listed in the grant**　王化平、刘梦华、董欣怡、石青、侯尧珍、黄强、福田敏男
+**Inventors**　Huaping Wang, Menghua Liu, Xinyi Dong, Qing Shi, Yaozhen Hou, Qiang Huang, Toshio Fukuda

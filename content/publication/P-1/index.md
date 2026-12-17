@@ -5,6 +5,15 @@ translationKey: publication-P-1
 title: "一种靶向投递的微T型机器人装置及应用方法"
 title_zh: "一种靶向投递的微T型机器人装置及应用方法"
 authors:
+- Huaping Wang
+- Yanfeng Zhao
+- Ran Zhao
+- Kaijun Lin
+- Jiaxin Liu
+- Qing Shi
+- Qiang Huang
+- Toshio Fukuda
+authors_zh:
 - 王化平
 - 赵言锋
 - 赵冉

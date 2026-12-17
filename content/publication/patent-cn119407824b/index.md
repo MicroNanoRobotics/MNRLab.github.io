@@ -5,6 +5,14 @@ translationKey: publication-patent-cn119407824b
 title: pH-responsive miniature end effector and its manufacturing method
 title_zh: 一种pH响应性微型末端操作器及其制造方法
 authors:
+- Huaping Wang
+- Zhengyuan Xin
+- Wenbo Li
+- Haotian Yang
+- Yaozhen Hou
+- Qing Shi
+- Qiang Huang
+authors_zh:
 - 王化平
 - 辛正远
 - 李文博
@@ -54,4 +62,4 @@ body_zh: |-
 
 **Original title**　一种pH响应性微型末端操作器及其制造方法
 
-**Inventors as listed in the grant**　王化平、辛正远、李文博、杨昊天、侯尧珍、石青、黄强
+**Inventors**　Huaping Wang, Zhengyuan Xin, Wenbo Li, Haotian Yang, Yaozhen Hou, Qing Shi, Qiang Huang

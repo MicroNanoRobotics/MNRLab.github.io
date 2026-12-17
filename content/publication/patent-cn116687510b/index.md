@@ -5,6 +5,16 @@ translationKey: publication-patent-cn116687510b
 title: Four-stage bladed microrobot for thrombus removal and a magnetically actuated thrombectomy system
 title_zh: 四级桨叶清栓微机器人及磁场驱动清栓微机器人系统
 authors:
+- Minqi Jiang
+- Huaping Wang
+- Shihao Zhong
+- Siyu Guo
+- Yukang Qiu
+- Yaozhen Hou
+- Qing Shi
+- Qiang Huang
+- Toshio Fukuda
+authors_zh:
 - 蒋敏齐
 - 王化平
 - 钟世豪
@@ -56,4 +66,4 @@ body_zh: |-
 
 **Original title**　四级桨叶清栓微机器人及磁场驱动清栓微机器人系统
 
-**Inventors as listed in the grant**　蒋敏齐、王化平、钟世豪、郭斯宇、裘宇康、侯尧珍、石青、黄强、福田敏男
+**Inventors**　Minqi Jiang, Huaping Wang, Shihao Zhong, Siyu Guo, Yukang Qiu, Yaozhen Hou, Qing Shi, Qiang Huang, Toshio Fukuda

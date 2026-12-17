@@ -5,6 +5,16 @@ translationKey: publication-patent-cn114681007b
 title: Magnetically controlled double-helical microrobot, its fabrication and applications
 title_zh: 双螺旋磁控微型机器人及其加工方法和应用
 authors:
+- Huaping Wang
+- Yaozhen Hou
+- Liwen Sun
+- Maolin Wang
+- Shihao Zhong
+- Yukang Qiu
+- Qing Shi
+- Qiang Huang
+- Toshio Fukuda
+authors_zh:
 - 王化平
 - 侯尧珍
 - 孙立文
@@ -57,4 +67,4 @@ body_zh: |-
 
 **Original title**　双螺旋磁控微型机器人及其加工方法和应用
 
-**Inventors as listed in the grant**　王化平、侯尧珍、孙立文、王茂霖、钟世豪、裘宇康、石青、黄强、福田敏男
+**Inventors**　Huaping Wang, Yaozhen Hou, Liwen Sun, Maolin Wang, Shihao Zhong, Yukang Qiu, Qing Shi, Qiang Huang, Toshio Fukuda

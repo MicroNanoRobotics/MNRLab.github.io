@@ -1,0 +1,19 @@
+{{/* Keep the English byline linked to the existing profile only when both names match. */}}
+{{- $terms := .GetTerms "authors" -}}
+{{- if and (eq .Lang "en") .Params.authors_zh -}}
+  {{- $localized := slice -}}
+  {{- range $index, $term := $terms -}}
+    {{- $person := $term -}}
+    {{- if lt $index (len $.Params.authors_zh) -}}
+      {{- $zh := index $.Params.authors_zh $index -}}
+      {{- with site.GetPage (printf "/authors/%s" $zh) -}}
+        {{- if and .File (eq .Title $term.Title) (eq .Params.title_zh $zh) -}}
+          {{- $person = . -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $localized = $localized | append $person -}}
+  {{- end -}}
+  {{- $terms = $localized -}}
+{{- end -}}
+{{- return $terms -}}

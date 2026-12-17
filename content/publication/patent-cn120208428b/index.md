@@ -5,6 +5,14 @@ translationKey: publication-patent-cn120208428b
 title: Miniature wastewater purification robot based on bacterial–algal symbiosis and its fabrication method
 title_zh: 基于菌藻共生系统的微型污水净化机器人及其制备方法
 authors:
+- Qiwen Zhang
+- Huaping Wang
+- Yubo Wang
+- Lian Duan
+- Xinyi Dong
+- Yanfeng Zhao
+- Jiaxin Liu
+authors_zh:
 - 张琦闻
 - 王化平
 - 王昱博
@@ -54,4 +62,4 @@ body_zh: |-
 
 **Original title**　基于菌藻共生系统的微型污水净化机器人及其制备方法
 
-**Inventors as listed in the grant**　张琦闻、王化平、王昱博、段练、董欣怡、赵言锋、刘佳欣
+**Inventors**　Qiwen Zhang, Huaping Wang, Yubo Wang, Lian Duan, Xinyi Dong, Yanfeng Zhao, Jiaxin Liu

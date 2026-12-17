@@ -5,6 +5,14 @@ translationKey: publication-patent-cn111371995b
 title: Image acquisition method and device for observing neuronal activity in animals
 title_zh: 用于观测动物神经元细胞活动的图像采集方法及装置
 authors:
+- Huaping Wang
+- Shaoan Wang
+- Yuhang Yang
+- Qiang Huang
+- Lu Cui
+- Jingxiao Li
+- Toshio Fukuda
+authors_zh:
 - 王化平
 - 王绍安
 - 杨宇航
@@ -55,4 +63,4 @@ body_zh: |-
 
 **Original title**　用于观测动物神经元细胞活动的图像采集方法及装置
 
-**Inventors as listed in the grant**　王化平、王绍安、杨宇航、黄强、崔露、李敬肖、福田敏男
+**Inventors**　Huaping Wang, Shaoan Wang, Yuhang Yang, Qiang Huang, Lu Cui, Jingxiao Li, Toshio Fukuda
