@@ -1,0 +1,41 @@
+---
+cms_language: zh
+cms_collection: patent_zh
+translationKey: publication-patent-cn114164106b
+title: 诱导原代皮层神经元轴突定向生长的三维组合微流道
+authors:
+- 王化平
+- 刘梦华
+- 董欣怡
+- 石青
+- 刘佳欣
+- 黄强
+- 福田敏男
+date: '2023-07-25T00:00:00Z'
+publishDate: '2023-07-25T00:00:00Z'
+publication_types:
+- patent
+publication: 中国发明专利 CN114164106B
+publication_short: CN114164106B
+summary: 中国发明专利 CN114164106B，授权公告日为 2023-07-25。
+abstract: 三维组合微流道通过支架连接两个细胞腔室，为原代皮层神经元轴突提供定向生长通道。
+tags:
+- Patent
+featured: false
+patent_type: 发明专利
+country: 中国
+application_number: '202111372784.7'
+publication_number: CN114164106A
+grant_number: CN114164106B
+status: 已授权
+url_source: https://patents.google.com/patent/CN114164106B/zh
+url_pdf: https://patentimages.storage.googleapis.com/d6/64/ca/461e5805c0ed9d/CN114164106B.pdf
+---
+
+## 专利信息
+
+- **专利权人**　北京理工大学
+- **申请号**　202111372784.7（2021-11-18 申请）
+- **申请公布号**　[CN114164106A](https://patents.google.com/patent/CN114164106A/zh)（2022-03-11 公布）
+- **授权公告号**　[CN114164106B](https://patents.google.com/patent/CN114164106B/zh)（2023-07-25 授权公告）
+- **专利号**　ZL202111372784.7
